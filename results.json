@@ -1,0 +1,10 @@
+{
+  "question": "What happens to subway entries with new fare gates?",
+  "estimate": -6.1517705522215556,
+  "se": 4.757335437824458,
+  "ci_low": -15.475976672733584,
+  "ci_high": 3.1724355682904717,
+  "n": 192,
+  "baseline": 130229.82142857143,
+  "pilot_complexes": 2
+}

@@ -116,7 +116,7 @@ def write_results(df, did):
     }
 
     output = json.dumps(results, indent=2)
-    path = Path(__file__).resolve().parents[1] / "results.json"
+    path = Path(__file__).resolve().with_name("results.json")
     path.write_text(output + "\n", encoding="utf-8")
     print(output)
 
